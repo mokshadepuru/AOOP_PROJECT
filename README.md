@@ -15,8 +15,8 @@ The project demonstrates Advanced Object-Oriented Programming concepts to ensure
 - Faculty Guide: [Enter faculty name]
 
 ## Team Members
-- [Name] – [Student ID]
-- [Name] – [Student ID]
+- Pragnya – 2520030238
+- Moksha – 2520030515
 
 ## Project Objectives
 - Allocate suitable parking spaces to vehicles.
